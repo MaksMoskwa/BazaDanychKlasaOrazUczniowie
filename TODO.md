@@ -1,1 +1,4 @@
-# BazaDanychKlasaOrazUczniowie
+- Referencje i przekazywanie argumentow
+- Dynamiczny wektor
+- Metody klasy
+- Obsluga bledow w klasie i pliku tekstowym
